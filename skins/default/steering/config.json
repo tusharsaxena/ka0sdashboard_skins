@@ -1,0 +1,27 @@
+{
+	"window": {
+		"size": {
+			"x": 150,
+			"y": 150
+		},
+		"background_opacity": 0
+	},
+	"steering": {
+		"size": {
+			"x": 150,
+			"y": 150
+		},
+		"position": {
+			"x": 0,
+			"y": 0
+		},
+        "image": {
+            "path": "steering",
+            "filename": "steering.<angle>.png"
+        },
+		"background_opacity": 0,
+		"attribute": "steer"
+	},
+	"dynamic_text": [],
+	"static_text": []
+}
