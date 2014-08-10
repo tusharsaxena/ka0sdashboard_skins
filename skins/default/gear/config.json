@@ -21,7 +21,14 @@
         },
         "background_opacity": 0,
         "attribute": "percent_rpm",
-        "shift_percent": 0.9
+        "states": [
+            {
+                "shift_percent": 0
+            },
+            {
+                "shift_percent": 0.92
+            }
+        ]
     },
     "dynamic_text": [
         {

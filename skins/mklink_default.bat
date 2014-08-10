@@ -1,0 +1,1 @@
+mklink /j D:\GIT\ka0sdashboard\kdb\img\skins\default D:\GIT\ka0sdashboard_skins\skins\default

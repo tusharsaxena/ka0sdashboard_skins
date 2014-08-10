@@ -1,0 +1,1 @@
+mklink /j D:\GIT\ka0sdashboard\kdb\img\skins\atorque_white D:\GIT\ka0sdashboard_skins\skins\atorque_white
