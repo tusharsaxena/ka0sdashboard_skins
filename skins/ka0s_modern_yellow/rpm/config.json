@@ -1,0 +1,210 @@
+{
+    "window": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "background_opacity": 0
+    },
+    "dial": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "dial",
+            "filename": "dial.png"
+        },
+        "background_opacity": 0
+    },
+    "needle": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "needle",
+            "filename": "needle.<angle>.png"
+        },
+        "background_opacity": 0,
+        "attribute": "percent_rpm",
+        "start_angle": 60,
+        "end_angle": 300
+    },
+    "ticks": [
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 25,
+                "y": 123
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 18,
+                "y": 91
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 27,
+                "y": 60
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 49,
+                "y": 37
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 82,
+                "y": 28
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 114,
+                "y": 37
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 37,
+                "y": 16
+            },
+            "position": {
+                "x": 136,
+                "y": 60
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 145,
+                "y": 91
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 16
+            },
+            "position": {
+                "x": 137,
+                "y": 123
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "attribute": "tick_labels_rpm"
+        }
+    ],
+    "dynamic_text": [
+        {
+            "size": {
+                "x": 200,
+                "y": 16
+            },
+            "position": {
+                "x": 0,
+                "y": 148
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 18,
+            "font_alignment": "center",
+            "attribute": "display_rpm"
+        }
+    ],
+    "static_text": [
+        {
+            "size": {
+                "x": 200,
+                "y": 12
+            },
+            "position": {
+                "x": 0,
+                "y": 110
+            },
+            "font_size": 9,
+            "font_alignment": "center",
+            "text": "x1000"
+        },
+        {
+            "size": {
+                "x": 200,
+                "y": 12
+            },
+            "position": {
+                "x": 0,
+                "y": 121
+            },
+            "font_size": 9,
+            "font_alignment": "center",
+            "text": "RPM"
+        }
+    ]
+}
