@@ -228,12 +228,6 @@
                 "blue": 255,
                 "alpha": 1
             },
-            "font_color": {
-                "red": 255,
-                "green": 255,
-                "blue": 255,
-                "alpha": 1
-            },
             "font_size": 12,
             "font_alignment": "center",
             "attribute": "display_rpm"
@@ -246,12 +240,6 @@
             "position": {
                 "x": 58,
                 "y": 82
-            },
-            "font_color": {
-                "red": 255,
-                "green": 0,
-                "blue": 0,
-                "alpha": 1
             },
             "font_color": {
                 "red": 255,

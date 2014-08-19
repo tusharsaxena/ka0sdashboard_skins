@@ -1,0 +1,218 @@
+{
+    "window": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "background_opacity": 0
+    },
+    "dial": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "dial",
+            "filename": "dial.png"
+        },
+        "background_opacity": 0
+    },
+    "needle": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "needle",
+            "filename": "needle.<angle>.png"
+        },
+        "background_opacity": 0,
+        "attribute": "percent_speed",
+        "start_angle": 45,
+        "end_angle": 315
+    },
+    "ticks": [
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 38,
+                "y": 132
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 25,
+                "y": 91
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 40,
+                "y": 49
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 84,
+                "y": 29
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 126,
+                "y": 49
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 139,
+                "y": 91
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        },
+        {
+            "size": {
+                "x": 36,
+                "y": 12
+            },
+            "position": {
+                "x": 125,
+                "y": 132
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "tick_labels_speed"
+        }
+    ],
+    "dynamic_text": [
+        {
+            "size": {
+                "x": 199,
+                "y": 16
+            },
+            "position": {
+                "x": 0,
+                "y": 148
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 12,
+            "font_alignment": "center",
+            "attribute": "display_speed"
+        },
+        {
+            "size": {
+                "x": 199,
+                "y": 12
+            },
+            "position": {
+                "x": 1,
+                "y": 132
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 10,
+            "font_alignment": "center",
+            "attribute": "display_distance_traveled"
+        }
+    ],
+    "static_text": []
+}
