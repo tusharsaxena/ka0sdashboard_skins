@@ -1,0 +1,35 @@
+{
+    "window": {
+        "size": {
+            "x": 80,
+            "y": 80
+        },
+        "background_opacity": 0
+    },
+    "dial": {
+        "size": {
+            "x": 80,
+            "y": 80
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "dial",
+            "filename": "dial.<state>.png"
+        },
+        "background_opacity": 0,
+        "attribute": "percent_rpm",
+        "states": [
+            {
+                "shift_percent": 0
+            },
+            {
+                "shift_percent": 0.92
+            }
+        ]
+    },
+    "dynamic_text": [],
+    "static_text": []
+}

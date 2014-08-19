@@ -1,0 +1,160 @@
+{
+    "window": {
+        "size": {
+            "x": 150,
+            "y": 150
+        },
+        "background_opacity": 0
+    },
+    "dial": {
+        "size": {
+            "x": 150,
+            "y": 150
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "dial",
+            "filename": "dial.png"
+        },
+        "background_opacity": 0
+    },
+    "needle": {
+        "size": {
+            "x": 150,
+            "y": 150
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "needle",
+            "filename": "needle.<angle>.png"
+        },
+        "background_opacity": 0,
+        "attribute": "percent_fuel",
+        "start_angle": 90,
+        "end_angle": 270
+    },
+    "dynamic_text": [
+        {
+            "size": {
+                "x": 150,
+                "y": 13
+            },
+            "position": {
+                "x": 0,
+                "y": 108
+            },
+            "font_color": {
+                "red": 255,
+                "green": 255,
+                "blue": 255,
+                "alpha": 1
+            },
+            "font_size": 10,
+            "font_alignment": "center",
+            "attribute": "display_fuel"
+        }
+    ],
+    "static_text": [
+        {
+            "size": {
+                "x": 20,
+                "y": 12
+            },
+            "position": {
+                "x": 28,
+                "y": 69
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "text": "E"
+        },
+        {
+            "size": {
+                "x": 20,
+                "y": 12
+            },
+            "position": {
+                "x": 39,
+                "y": 46
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 9,
+            "font_alignment": "center",
+            "text": "1/4"
+        },
+        {
+            "size": {
+                "x": 20,
+                "y": 14
+            },
+            "position": {
+                "x": 65,
+                "y": 32
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 9,
+            "font_alignment": "center",
+            "text": "1/2"
+        },
+        {
+            "size": {
+                "x": 20,
+                "y": 12
+            },
+            "position": {
+                "x": 91,
+                "y": 46
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 9,
+            "font_alignment": "center",
+            "text": "3/4"
+        },
+		{
+            "size": {
+                "x": 20,
+                "y": 12
+            },
+            "position": {
+                "x": 101,
+                "y": 69
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+            "font_size": 11,
+            "font_alignment": "center",
+            "text": "F"
+        }
+    ]
+}

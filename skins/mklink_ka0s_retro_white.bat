@@ -1,0 +1,1 @@
+mklink /j D:\GIT\ka0sdashboard\kdb\img\skins\ka0s_retro_white D:\GIT\ka0sdashboard_skins\skins\ka0s_retro_white
