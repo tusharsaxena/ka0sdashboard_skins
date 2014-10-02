@@ -21,7 +21,7 @@
         },
         "background_opacity": 0
     },
-    "#overlay": {
+    "overlay": {
         "size": {
             "x": 200,
             "y": 200
