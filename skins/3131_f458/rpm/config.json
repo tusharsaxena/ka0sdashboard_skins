@@ -36,24 +36,26 @@
         },
         "background_opacity": 0
     },
-    "needle": {
-        "size": {
-            "x": 200,
-            "y": 200
-        },
-        "position": {
-            "x": 0,
-            "y": 0
-        },
-        "image": {
-            "path": "needle",
-            "filename": "needle.<angle>.png"
-        },
-        "background_opacity": 0,
-        "attribute": "percent_rpm",
-        "start_angle": 0,
-        "end_angle": 244
-    },
+    "needles": [
+	    {
+	        "size": {
+	            "x": 200,
+	            "y": 200
+	        },
+	        "position": {
+	            "x": 0,
+	            "y": 0
+	        },
+	        "image": {
+	            "path": "needle",
+	            "filename": "needle.<angle>.png"
+	        },
+	        "background_opacity": 0,
+	        "attribute": "percent_rpm",
+	        "start_angle": 0,
+	        "end_angle": 244
+	    }
+	],
     "ticks": [
         {
             "size": {

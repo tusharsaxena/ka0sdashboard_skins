@@ -21,24 +21,26 @@
         },
         "background_opacity": 0
     },
-    "needle": {
-        "size": {
-            "x": 150,
-            "y": 150
-        },
-        "position": {
-            "x": 0,
-            "y": 0
-        },
-        "image": {
-            "path": "needle",
-            "filename": "needle.<angle>.png"
-        },
-        "background_opacity": 0,
-        "attribute": "percent_fuel",
-        "start_angle": 120,
-        "end_angle": 240
-    },
+    "needles": [
+	    {
+	        "size": {
+	            "x": 150,
+	            "y": 150
+	        },
+	        "position": {
+	            "x": 0,
+	            "y": 0
+	        },
+	        "image": {
+	            "path": "needle",
+	            "filename": "needle.<angle>.png"
+	        },
+	        "background_opacity": 0,
+	        "attribute": "percent_fuel",
+	        "start_angle": 120,
+	        "end_angle": 240
+	    }
+	],
     "dynamic_text": [
         {
             "size": {
