@@ -24,7 +24,31 @@
             "attribute": "percent_rpm",
 	        "values" : [
 	            0,
-	            0.92
+	            0.50,
+	            0.80
+	        ]
+        }
+    },
+    "overlay": {
+        "size": {
+            "x": 200,
+            "y": 200
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "overlay",
+            "filename": "overlay.<state>.png"
+        },
+        "background_opacity": 0,
+        "states": {
+            "attribute": "percent_rpm",
+	        "values" : [
+	            0,
+	            0.50,
+	            0.80
 	        ]
         }
     },
