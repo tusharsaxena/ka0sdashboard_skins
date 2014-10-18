@@ -17,9 +17,16 @@
         },
         "image": {
             "path": "dial",
-            "filename": "dial.png"
+            "filename": "dial.<state>.png"
         },
-        "background_opacity": 0
+        "background_opacity": 0,
+        "states": {
+            "attribute": "percent_rpm",
+	        "values" : [
+	            0,
+	            0.92
+	        ]
+        }
     },
     "needles": [
 		{
@@ -55,8 +62,26 @@
             },
             "background_opacity": 0,
             "attribute": "percent_rpm",
+            "start_angle": 245,
+            "end_angle": 475
+        },
+		{
+            "size": {
+                "x": 200,
+                "y": 200
+            },
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "image": {
+                "path": "needle",
+                "filename": "needle.<angle>.png"
+            },
+            "background_opacity": 0,
+            "attribute": "percent_rpm",
             "start_angle": 295,
-            "end_angle": 425
+            "end_angle": 65
         }
     ],
     "ticks": [
