@@ -24,34 +24,27 @@
             "attribute": "percent_rpm",
 	        "values" : [
 	            0,
-	            0.50,
-	            0.80
+	            0.92
 	        ]
         }
     },
-    "overlay": {
-        "size": {
-            "x": 200,
-            "y": 200
-        },
-        "position": {
-            "x": 0,
-            "y": 0
-        },
-        "image": {
-            "path": "overlay",
-            "filename": "overlay.<state>.png"
-        },
-        "background_opacity": 0,
-        "states": {
-            "attribute": "percent_rpm",
-	        "values" : [
-	            0,
-	            0.50,
-	            0.80
-	        ]
-        }
-    },
+    "overlays": [
+	    {
+	        "size": {
+	            "x": 200,
+	            "y": 200
+	        },
+	        "position": {
+	            "x": 0,
+	            "y": 0
+	        },
+	        "image": {
+	            "path": "overlay",
+	            "filename": "overlay.png"
+	        },
+	        "background_opacity": 0
+	    }
+	],
     "needles": [
 		{
             "size": {
