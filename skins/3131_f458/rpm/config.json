@@ -21,21 +21,23 @@
         },
         "background_opacity": 0
     },
-    "overlay": {
-        "size": {
-            "x": 200,
-            "y": 200
-        },
-        "position": {
-            "x": 0,
-            "y": 0
-        },
-        "image": {
-            "path": "dial",
-            "filename": "overlay.png"
-        },
-        "background_opacity": 0
-    },
+    "overlays": [
+	    {
+	        "size": {
+	            "x": 200,
+	            "y": 200
+	        },
+	        "position": {
+	            "x": 0,
+	            "y": 0
+	        },
+	        "image": {
+	            "path": "dial",
+	            "filename": "overlay.png"
+	        },
+	        "background_opacity": 0
+	    }
+	],
     "needles": [
 	    {
 	        "size": {
