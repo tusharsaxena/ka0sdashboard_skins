@@ -1,0 +1,74 @@
+{
+    "window": {
+        "size": {
+            "x": 80,
+            "y": 80
+        },
+        "background_opacity": 0
+    },
+    "dial": {
+        "size": {
+            "x": 80,
+            "y": 80
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "dial",
+            "filename": "dial.<state>.png"
+        },
+        "background_opacity": 0,
+        "states": {
+            "attribute": "percent_rpm",
+	        "values" : [
+	            0,
+	            0.92
+	        ]
+        }
+    },
+    "dynamic_text": [
+        {
+            "size": {
+                "x": 80,
+                "y": 40
+            },
+            "position": {
+                "x": 0,
+                "y": 6
+            },
+            "font_size": 40,
+            "font_alignment": "center",
+            "attribute": "display_gear_primary"
+        },
+        {
+            "size": {
+                "x": 20,
+                "y": 12
+            },
+            "position": {
+                "x": 48,
+                "y": 15
+            },
+            "font_size": 12,
+            "font_alignment": "left",
+            "attribute": "display_gear_secondary"
+        }
+    ],
+    "static_text": [
+        {
+            "size": {
+                "x": 80,
+                "y": 10
+            },
+            "position": {
+                "x": 0,
+                "y": 54
+            },
+            "font_size": 10,
+            "font_alignment": "center",
+            "text": "Gear"
+        }
+    ]
+}

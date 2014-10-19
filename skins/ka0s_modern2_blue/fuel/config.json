@@ -1,0 +1,105 @@
+{
+    "window": {
+        "size": {
+            "x": 150,
+            "y": 150
+        },
+        "background_opacity": 0
+    },
+    "dial": {
+        "size": {
+            "x": 150,
+            "y": 150
+        },
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "image": {
+            "path": "dial",
+            "filename": "dial.png"
+        },
+        "background_opacity": 0
+    },
+    "needles": [
+	    {
+	        "size": {
+	            "x": 150,
+	            "y": 150
+	        },
+	        "position": {
+	            "x": 0,
+	            "y": 0
+	        },
+	        "image": {
+	            "path": "needle",
+	            "filename": "needle.<angle>.png"
+	        },
+	        "background_opacity": 0,
+	        "attribute": "percent_fuel",
+	        "start_angle": 120,
+	        "end_angle": 240
+	    }
+	],
+    "dynamic_text": [
+        {
+            "size": {
+                "x": 150,
+                "y": 12
+            },
+            "position": {
+                "x": 0,
+                "y": 99
+            },
+            "font_color": {
+                "red": 0,
+                "green": 0,
+                "blue": 0,
+                "alpha": 1
+            },
+			"font_size": 12,
+            "font_alignment": "center",
+            "attribute": "display_fuel"
+        }
+    ],
+    "static_text": [
+        {
+			"size": {
+				"x": 36,
+				"y": 12
+			},
+			"position": {
+				"x": 28,
+				"y": 45
+			},
+			"font_color": {
+				"red": 255,
+				"green": 255,
+				"blue": 255,
+				"alpha": 1
+			},
+			"font_size": 16,
+			"font_alignment": "center",
+			"text": "E"
+        },
+        {
+			"size": {
+				"x": 36,
+				"y": 12
+			},
+			"position": {
+				"x": 86,
+				"y": 45
+			},
+			"font_color": {
+				"red": 255,
+				"green": 255,
+				"blue": 255,
+				"alpha": 1
+			},
+			"font_size": 16,
+			"font_alignment": "center",
+			"text": "F"
+		}
+    ]
+}
