@@ -6,8 +6,8 @@
         },
         "background_opacity": 0
     },
-    "brake": {
-        "image": {
+    "underlays": [
+		{
             "size": {
                 "x": 100,
                 "y": 100
@@ -22,26 +22,7 @@
 	        },
             "background_opacity": 0
         },
-        "bar": {
-            "color": {
-                "red": 223,
-                "green": 0,
-                "blue": 0
-            },
-            "position": {
-                "x": 102,
-                "y": {
-                    "start": 84,
-                    "max": 82
-                }
-            },
-            "width": 3,
-            "background_opacity": 1,
-            "attribute": "brake"
-        }
-    },
-    "accelerator": {
-        "image": {
+		{
             "size": {
                 "x": 43,
                 "y": 100
@@ -55,25 +36,72 @@
 	            "filename": "accelerator.png"
 	        },
             "background_opacity": 0
-        },
-        "bar": {
+        }
+    ],
+    "bars": [
+        {
             "color": {
-                "red": 0,
-                "green": 224,
+                "red": 223,
+                "green": 0,
                 "blue": 0
             },
             "position": {
-                "x": 154,
+                "x": {
+                    "coordinates": {
+                        "min": 102,
+                        "max": 105
+                    },
+                    "attribute": {
+                        "name": "static_attribute",
+                        "min": 0,
+                        "max": 1
+                    }
+                },
                 "y": {
-                    "start": 92,
-                    "max": 90
+                    "coordinates": {
+                        "min": 80,
+                        "max": 0
+                    },
+                    "attribute": {
+                        "name": "brake",
+                        "min": 0,
+                        "max": 1
+                    }
                 }
             },
-            "width": 3,
-            "background_opacity": 1,
-            "attribute": "accelerator"
+            "background_opacity": 1
+        },
+        {
+            "color": {
+                "red": 0,
+                "green": 223,
+                "blue": 0
+            },
+            "position": {
+                "x": {
+                    "coordinates": {
+                        "min": 154,
+                        "max": 157
+                    },
+                    "attribute": {
+                        "name": "static_attribute",
+                        "min": 0,
+                        "max": 1
+                    }
+                },
+                "y": {
+                    "coordinates": {
+                        "min": 100,
+                        "max": 8
+                    },
+                    "attribute": {
+                        "name": "accelerator",
+                        "min": 0,
+                        "max": 1
+                    }
+                }
+            },
+            "background_opacity": 1
         }
-    },
-    "dynamic_text": [],
-    "static_text": []
+	]
 }

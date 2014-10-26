@@ -230,6 +230,5 @@
             "font_alignment": "center",
             "attribute": "display_distance_traveled"
         }
-    ],
-    "static_text": []
+    ]
 }

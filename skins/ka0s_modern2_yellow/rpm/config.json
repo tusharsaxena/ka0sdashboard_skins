@@ -180,6 +180,5 @@
             "font_alignment": "center",
             "attribute": "display_rpm"
         }
-    ],
-    "static_text": []
+    ]
 }

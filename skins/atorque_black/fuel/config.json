@@ -61,6 +61,5 @@
             "font_alignment": "center",
             "attribute": "display_fuel"
         }
-    ],
-    "static_text": []
+    ]
 }

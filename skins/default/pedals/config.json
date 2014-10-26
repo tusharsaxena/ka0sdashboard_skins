@@ -6,8 +6,8 @@
         },
         "background_opacity": 0
     },
-    "clutch": {
-        "image": {
+    "underlays": [
+        {
             "size": {
                 "x": 54,
                 "y": 100
@@ -16,32 +16,13 @@
                 "x": 0,
                 "y": 0
             },
-	        "image": {
-	            "path": "pedals",
-	            "filename": "clutch.png"
-	        },
+            "image": {
+                "path": "pedals",
+                "filename": "clutch.png"
+            },
             "background_opacity": 0
         },
-        "bar": {
-            "color": {
-                "red": 0,
-                "green": 0,
-                "blue": 223
-            },
-            "position": {
-                "x": 56,
-                "y": {
-                    "start": 82,
-                    "max": 80
-                }
-            },
-            "width": 3,
-            "background_opacity": 1,
-            "attribute": "clutch"
-        }
-    },
-    "brake": {
-        "image": {
+        {
             "size": {
                 "x": 54,
                 "y": 100
@@ -50,32 +31,13 @@
                 "x": 63,
                 "y": 0
             },
-	        "image": {
-	            "path": "pedals",
-	            "filename": "brake.png"
-	        },
+            "image": {
+                "path": "pedals",
+                "filename": "brake.png"
+            },
             "background_opacity": 0
         },
-        "bar": {
-            "color": {
-                "red": 223,
-                "green": 0,
-                "blue": 0
-            },
-            "position": {
-                "x": 119,
-                "y": {
-                    "start": 82,
-                    "max": 80
-                }
-            },
-            "width": 3,
-            "background_opacity": 1,
-            "attribute": "brake"
-        }
-    },
-    "accelerator": {
-        "image": {
+        {
             "size": {
                 "x": 54,
                 "y": 100
@@ -84,30 +46,109 @@
                 "x": 126,
                 "y": 0
             },
-	        "image": {
-	            "path": "pedals",
-	            "filename": "accelerator.png"
-	        },
+            "image": {
+                "path": "pedals",
+                "filename": "accelerator.png"
+            },
             "background_opacity": 0
+        }
+    ],
+    "bars": [
+        {
+            "color": {
+                "red": 0,
+                "green": 0,
+                "blue": 223
+            },
+            "position": {
+                "x": {
+                    "coordinates": {
+                        "min": 55,
+                        "max": 59
+                    },
+                    "attribute": {
+                        "name": "static_attribute",
+                        "min": 0,
+                        "max": 1
+                    }
+                },
+                "y": {
+                    "coordinates": {
+                        "min": 80,
+                        "max": 0
+                    },
+                    "attribute": {
+                        "name": "clutch",
+                        "min": 0,
+                        "max": 1
+                    }
+                }
+            },
+            "background_opacity": 1
         },
-        "bar": {
+        {
+            "color": {
+                "red": 223,
+                "green": 0,
+                "blue": 0
+            },
+            "position": {
+                "x": {
+                    "coordinates": {
+                        "min": 119,
+                        "max": 123
+                    },
+                    "attribute": {
+                        "name": "static_attribute",
+                        "min": 0,
+                        "max": 1
+                    }
+                },
+                "y": {
+                    "coordinates": {
+                        "min": 80,
+                        "max": 0
+                    },
+                    "attribute": {
+                        "name": "brake",
+                        "min": 0,
+                        "max": 1
+                    }
+                }
+            },
+            "background_opacity": 1
+        },
+        {
             "color": {
                 "red": 0,
                 "green": 224,
                 "blue": 0
             },
             "position": {
-                "x": 182,
+                "x": {
+                    "coordinates": {
+                        "min": 182,
+                        "max": 187
+                    },
+                    "attribute": {
+                        "name": "static_attribute",
+                        "min": 0,
+                        "max": 1
+                    }
+                },
                 "y": {
-                    "start": 100,
-                    "max": 98
+                    "coordinates": {
+                        "min": 100,
+                        "max": 0
+                    },
+                    "attribute": {
+                        "name": "accelerator",
+                        "min": 0,
+                        "max": 1
+                    }
                 }
             },
-            "width": 3,
-            "background_opacity": 1,
-            "attribute": "accelerator"
+            "background_opacity": 1
         }
-    },
-    "dynamic_text": [],
-    "static_text": []
+    ]
 }

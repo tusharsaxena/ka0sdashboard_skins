@@ -21,7 +21,5 @@
         },
 		"background_opacity": 0,
 		"attribute": "steer"
-	},
-	"dynamic_text": [],
-	"static_text": []
+	}
 }
